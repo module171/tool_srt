@@ -1,0 +1,8 @@
+# Thư viện cần thiết
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+
+# Thư viện có sẵn trong Python
+# tkinter - giao diện đồ họa
+# os, glob, pathlib - xử lý file và thư mục  
+# datetime - xử lý thời gian
